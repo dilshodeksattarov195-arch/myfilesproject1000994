@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searchcalculate",
+        "uuid": 810110,
+        "checksum": "ze9gs"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
